@@ -126,7 +126,7 @@ export function kastle() {
   g.block(...stage.rect(3, 2, stage.back * 5 - (stage.back > 0 ? 1 : 0), 2), 1.0, { prop: 'drums' });
   // The crystal ball: lit up in the far corner of the stage, the stand under it, the record crates under it, where the
   // camera sees the whole of it over the fight rather than through it.
-  g.block(...stage.rect(1, 4, stage.back < 0 ? 3 : -6, 4), 7, { prop: 'krystalball', sturdy: true, height: 7.6, lights: 'multi' });
+  g.block(...stage.rect(1, 4, stage.back < 0 ? 3 : -6, 4), 3.4, { prop: 'krystalball', sturdy: true });
   g.block(...stage.rect(9, 3, -stage.back * 7, 1), 1.0, { prop: 'barrier', sturdy: true });
   for (const [a, b] of [[1, -6], [17, -6]]) g.pillar(...stage.tile(a, b), 1.2, { prop: 'lamp' });
   g.foe('dragon', ...stage.tile(11, 0), { range: 6 });

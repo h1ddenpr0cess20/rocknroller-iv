@@ -20,6 +20,10 @@ built on the
 renderer, physics, camera, stage and sound), with the nights, cast, props,
 music and look all its own.
 
+![The title screen](docs/screenshots/title.jpg)
+
+![Krystal Kastle: her crystal ball on its table, and the Red Dragon](docs/screenshots/10-kastle.jpg)
+
 ## Run
 
 ```sh
@@ -122,6 +126,8 @@ review after a night says when a jewel has come loose, and the **Jewel Case**
 on the title is where you choose which one Rock rolls in. The chips he sheds
 when he takes a knock are the same stone.
 
+![The Jewel Case](docs/screenshots/jewel-case.jpg)
+
 ### What is in the way
 
 - **Guest list only**: a velvet rope or a barrier across the way on. Find the **backstage pass** somewhere on the same night to lift it.
@@ -151,6 +157,11 @@ song.
 | 8 | **Critical Mass** | The last Friday of the month, every bike in the city on the avenue: the drum line, the route, the shed where the art bikes are built, and the bandstand where the ride ends. |
 | 9 | **The Last L Train** | The last train to the end of the line: the platform under the crystal roof, down the cars, a party in the dining car, up on the roof in the tunnel, and off at the far end. |
 | 10 | **Krystal Kastle** | Krystal's own kastle, its walls all crystal: the avenue to it, the concourse, down the stands under the disco balls, across the crowd on the flying carpet, and onto the stage, where her crystal ball stands lit on its table and **the Red Dragon**, woken by the bass, is waiting. |
+
+| | |
+|---|---|
+| ![The Record Shop](docs/screenshots/2-records.jpg) | ![Krystal Kaves](docs/screenshots/3-kaves.jpg) |
+| ![The Cave Troll](docs/screenshots/3-kaves-troll.jpg) | ![The Gallery Opening](docs/screenshots/7-gallery.jpg) |
 
 ## Krystal's crystal ball
 
