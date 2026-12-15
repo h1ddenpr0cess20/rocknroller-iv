@@ -6,10 +6,10 @@ import { across, backTile, barred, branch, flat, wallTile, wash } from 'madness-
  * Night 7: The Gallery Opening. A show of crystal sculpture on an island in
  * the river: in by the door at the top of the old tower, down past the
  * close, along the river on the gondola past the neon triangles; into the
- * ballroom where the main piece is, a geode as big as a car; through the
- * back rooms and the cloister; and out to the sculpture garden on the
- * point, where the Wizard of the Tower, the artist, is waiting to hear what
- * you thought of it. The show is in the white room after.
+ * main room, where the main piece is, a geode as big as a car, and the
+ * Wizard of the Tower, whose show it is, waiting by it to hear what you
+ * thought; through the back rooms and the cloister; and out to the
+ * sculpture garden on the point, the stage door at the far end of it.
  */
 
 /** A white cube: gallery white, a cold teal, a magenta, a pale gold. */
@@ -40,7 +40,7 @@ export function gallery() {
   const sign = (p, along, text, color = WHITE[3], size = 0.5, height = 1.6) => g.light('neon', ...wallTile(p, along), { text, color, height, size });
   const WALK = { floor: 'cobble', wall: 'stucco' };
 
-  // The top of the tower, the bells hanging over it, the city under the glitter below.
+  // The top of the tower, the city under the glitter below.
   g.room(2, 4, 5, 5, 90, { lamps: 3, floor: 'planks', wall: 'fence' });
   g.start = { x: 4, z: 6 };
   const d = digger(g, { x: 7, z: 6, h: 90, heading: '+x' });
@@ -54,7 +54,7 @@ export function gallery() {
   d.turn('+z', WALK);
   d.hall(2, WALK);
 
-  // The gallery close: the market stalls, a policeman, the film crew's glitter cannons going off across it.
+  // The gallery close: the food carts, a policeman, the film crew's fog machines going off across it.
   const close = d.room(13, 11, { floor: 'cobble', wall: 'stucco' });
   g.pillar(...close.tile(3, 0), 1.2, { prop: 'fountain' });
   for (const k of [2, 6, 10]) g.pillar(...backTile(close, k), 1.4, { prop: 'stall' });
@@ -68,7 +68,7 @@ export function gallery() {
   d.turn('+x', WALK);
   d.hall(2, WALK);
 
-  // The river walk, black: the bells coming down, lanterns to bounce off, the skaters, a grandmother on her way to the concert.
+  // The river walk: the crystals coming down, shards to bounce off, the skaters, a poet on the way to the opening.
   const river = d.hall(22, { width: 7, ...WALK });
   g.ice(...river.rect(9, 4, river.lo + 2, 3));
   for (const k of [2, 6, 14, 18]) g.pillar(...backTile(river, k), 1.2, { prop: 'neontri' });
@@ -81,7 +81,7 @@ export function gallery() {
   g.vinyl(...river.tile(21, -2), 50);
   for (const k of [4, 12, 20]) lantern(river, k);
   g.light('festoon', ...river.tile(1, -3), { to: [20 * river.dir[0] + 6 * river.across[0], 20 * river.dir[1] + 6 * river.across[1]], colors: [WHITE[0], WHITE[2]], height: 2.6 });
-  // Off the walk, along a jetty out over the ice: the first crystal ball, at the very end.
+  // Off the walk, along a jetty out over the river: the first crystal ball, at the very end.
   const jettyRoot = branch(d, river, 6, 'front', 4);
   const jetty = jettyRoot.bridge(8, { floor: 'planks' });
   g.foe('pigeon', ...jetty.tile(4, 0), { path: [jetty.tile(1, 0), jetty.tile(6, 0)] });
@@ -93,11 +93,12 @@ export function gallery() {
   d.stairs(4, 2, { wall: 'stucco' });
   d.hall(2, { floor: 'marble', wall: 'crystal' });
 
-  // The town hall's party dance: candelabra, the crystals, the mayor's guests, and a grandmother who has had enough of the lot of them.
+  // The main room: candelabra, the main piece (a geode as big as a car), and the Wizard of the Tower, whose show it is, waiting
+  // by it to hear what Rock thought.
   const ball = d.room(17, 13, { floor: 'marble', wall: 'crystal' });
   for (const [a, b] of [[2, -5], [2, 5], [7, -5], [12, 5], [15, -5]]) g.pillar(...ball.tile(a, b), 0.8, { prop: 'candelabra' });
   g.block(...ball.rect(9, 2, ball.back * 5 - (ball.back > 0 ? 1 : 0), 2), 2.2, { prop: 'geode', sturdy: true, lights: 'warm' });
-  g.foe('influencer', ...ball.tile(5, 1), { range: 5 }).foe('fan', ...ball.tile(12, -2), { range: 5 }).foe('poet', ...ball.tile(14, 3), { range: 4 });
+  g.foe('wizard', ...ball.tile(12, -2), { range: 6 });
   g.pick(...ball.tile(3, 0), 10).pick(...ball.tile(9, 3), 10).pick(...ball.tile(14, 0), 10);
   g.lighter(...ball.tile(16, 4));
   wash(g, ball, [WHITE[2], WHITE[3]], { cans: 2, program: 'static' });
@@ -127,8 +128,9 @@ export function gallery() {
   g.foe('skater', ...landing.tile(2, 0), { range: 3 });
   d.ferry(12, { size: 3, period: 7 });
 
-  // The island, the gallery's yard: mimes to bounce off, the crowd's mothers, and the last crystal ball in the crypt behind a fall of stone.
-  const isle = d.room(15, 13, { floor: 'marble', wall: 'stucco' });
+  // The point, the sculpture garden: shards to bounce off, the last of the crowd, and the last crystal ball in the crypt behind
+  // a fall of stone.
+  const isle = d.room(15, 13, { floor: 'marble', wall: 'crystal' });
   for (const [a, b] of [[3, -4], [11, 4], [12, -4]]) g.bumper(...isle.tile(a, b), { radius: 0.45, look: 'shard' });
   g.foe('emo', ...isle.tile(6, 2), { range: 5 }).foe('goth', ...isle.tile(9, -2), { range: 5 });
   g.foe('pigeon', ...isle.tile(8, 0), { path: [isle.tile(3, -3), isle.tile(13, -3), isle.tile(13, 3), isle.tile(3, 3)] });

@@ -84,7 +84,7 @@ export function loft() {
   d.hall(5, LANE);
   d.turn('+x', { wall: 'crystal', floor: 'checker' });
 
-  // The studios under the old town hall: the carts' stock stacked up, a hipster on his break.
+  // The studios on the second floor: the carts' stock stacked up, a hipster on his break.
   const arcade = d.hall(11, { wall: 'crystal', floor: 'checker' });
   g.foe('hipster', ...arcade.tile(5, 0), { range: 5, path: [arcade.tile(2, 0), arcade.tile(9, 0)] });
   g.pick(...arcade.tile(9, 1), 10).pick(...arcade.tile(3, -1), 5);

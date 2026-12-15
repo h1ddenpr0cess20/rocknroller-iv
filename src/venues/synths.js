@@ -59,7 +59,7 @@ export function synths() {
   g.light('festoon', ...bazaar.tile(0, -6), { to: [16 * bazaar.dir[0] + 12 * bazaar.across[0], 16 * bazaar.dir[1] + 12 * bazaar.across[1]], colors: PATCH, height: 2.6 });
   g.light('par', ...wallTile(bazaar, 8), { colors: [PATCH[0]], program: 'static', glow: 0.6, reach: 7, aim: toBack(bazaar).map((v) => -4 * v), height: 1.4 });
   sign(bazaar, 4, 'SOLDER!', PATCH[2], 0.5);
-  // The back office, off the side of the soldering floor, behind a curtain, the Naughty List on the wall: the first crystal ball.
+  // The back office, off the side of the soldering floor, behind a curtain, the parts list on the wall: the first crystal ball.
   const jeweller = branch(d, bazaar, 10, 'front', 7);
   const cloth = jeweller.hall(5, { floor: 'carpet', wall: 'crystal' });
   flat(g, cloth, 3, { look: 'curtain' });

@@ -3,7 +3,7 @@
  *
  *   ★  Make the show: get to the stage door.
  *   ★  Crowd-pleaser: smash at least three in four of the people in the way.
- *   ★  Souvenir hunter: find all three snow globes.
+ *   ★  Souvenir hunter: find all three of Krystal's crystal balls.
  */
 
 export const SMASH_SHARE = 0.75;
@@ -14,7 +14,7 @@ export function goals({ smashed = 0, foes = 0, globes = 0 }) {
   return [
     { id: 'show', title: 'Make the show', text: 'Get to the stage door.', met: true },
     { id: 'crowd', title: 'Crowd-pleaser', text: `Smash ${Math.ceil(foes * SMASH_SHARE)} of the ${foes} people in the way.`, met: foes === 0 || smashed >= Math.ceil(foes * SMASH_SHARE), progress: [Math.min(smashed, foes), foes] },
-    { id: 'globes', title: 'Souvenir hunter', text: 'Find all three snow globes.', met: globes >= GLOBES, progress: [Math.min(globes, GLOBES), GLOBES] },
+    { id: 'globes', title: 'Souvenir hunter', text: 'Find all three crystal balls.', met: globes >= GLOBES, progress: [Math.min(globes, GLOBES), GLOBES] },
   ];
 }
 

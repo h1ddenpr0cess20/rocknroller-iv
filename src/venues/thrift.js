@@ -79,14 +79,14 @@ export function thrift() {
   g.tape(...hall.tile(18, 5));
   wash(g, hall, [TAGS[0], TAGS[1]], { cans: 3, program: 'chase', every: 3 });
   sign(hall, 9.5, 'SORTING', TAGS[3], 0.5, 1.9);
-  // The dead letter office, behind a partition at the back: the first crystal ball.
+  // The returns room, behind a partition at the back: the first crystal ball.
   const dead = branch(d, hall, 5, 'back', 7);
   const part = dead.hall(5, HALL);
   flat(g, part, 3, { look: 'drywall' });
   const letters = dead.room(5, 5, { floor: 'carpet', wall: 'crystal' });
   g.globe(...letters.tile(3, 0));
   g.block(...letters.rect(1, 1, -2, 2), 0.9, { prop: 'cabinet' });
-  // The postmaster's office, off the front: the backstage pass in the in-tray.
+  // The manager's office, off the front: the backstage pass in the in-tray.
   const office = branch(d, hall, 14, 'front', 7);
   office.hall(3, HALL);
   const desk = office.room(7, 7, { floor: 'carpet', wall: 'crystal' });

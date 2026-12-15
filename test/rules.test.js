@@ -67,7 +67,7 @@ test('everyone in the way is sculpted, and nobody is sculpted who is not in the 
   }
 });
 
-test('stars: one for making the show, one for smashing three in four, one for the three snow globes', () => {
+test('stars: one for making the show, one for smashing three in four, one for the three crystal balls', () => {
   assert.equal(stars({ smashed: 0, foes: 12, globes: 0 }), 1);
   assert.equal(stars({ smashed: 9, foes: 12, globes: 0 }), 2);
   assert.equal(stars({ smashed: 8, foes: 12, globes: GLOBES }), 2);

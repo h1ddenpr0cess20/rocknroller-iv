@@ -53,7 +53,7 @@ export function ltrain() {
   d.turn('+z', PLATFORM);
   d.hall(2, PLATFORM);
 
-  // The platform: ice on it, the engine's steam going across it on the beat, everyone going the end of the line with everything they own.
+  // The platform: a spill on it, the engine's steam going across it on the beat, everyone going to the end of the line with everything they own.
   const platform = d.hall(20, { width: 7, ...PLATFORM });
   g.ice(...platform.rect(3, 4, platform.lo + 1, 5));
   g.pyro(...across(platform, 10, { beats: 4 }));
@@ -103,7 +103,7 @@ export function ltrain() {
   g.pillar(...berth.tile(1, 1), 1.0, { prop: 'crates' });
   d.hall(2, GANGWAY);
 
-  // The baggage car: the parcels sliding off the racks on the beat, a bouncer travelling as luggage.
+  // The baggage car: the crates sliding off the racks on the beat, a bouncer travelling as luggage.
   const baggage = d.hall(16, { width: 5, floor: 'planks', wall: 'corrugated' });
   g.drop(...across(baggage, 4, { beats: 4 }));
   g.drop(...across(baggage, 9, { beats: 4, offset: 0.5 }));

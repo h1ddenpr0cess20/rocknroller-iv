@@ -72,7 +72,7 @@ export function kastle() {
   d.turn('+x', { floor: 'checker', wall: 'crystal' });
   d.hall(2, { floor: 'checker', wall: 'crystal' });
 
-  // The hall on the square: the cold brew stand down the back, a scene kid lost, security everywhere, the box office with the backstage pass.
+  // The concourse: the cold brew stand down the back, a scene kid lost, security everywhere, the box office with the backstage pass.
   const concourse = d.room(15, 13, { floor: 'checker', wall: 'crystal' });
   g.block(...concourse.rect(3, 9, concourse.back * 6, 1), 0.9, { prop: 'bar' });
   g.vinyl(...concourse.tile(5, concourse.back * 5), 60).vinyl(...concourse.tile(10, concourse.back * 5), 60);

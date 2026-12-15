@@ -39,7 +39,7 @@ export function rooftop() {
   const sign = (p, along, text, color = SKYLINE[3], size = 0.6, height = 1.6) => g.light('neon', ...wallTile(p, along), { text, color, height, size });
   const STREET = { floor: 'asphalt', wall: 'brick' };
 
-  // The water tower: the bells, the whole town below, lit up for party.
+  // The water tower: the whole town below, lit up.
   g.room(2, 4, 5, 5, 70, { lamps: 3, floor: 'planks', wall: 'crystal' });
   g.start = { x: 4, z: 6 };
   g.light('klieg', 3, 8, { yaw: 0.9, sweep: 0.8, shift: 0 });
@@ -119,7 +119,7 @@ export function rooftop() {
   g.pick(...gallery.tile(2, 0), 5).pick(...gallery.tile(7, -1), 5).pick(...gallery.tile(15, 1), 10);
   sign(gallery, 3, 'ATTIC', SKYLINE[3], 0.6, 1.8);
   sign(gallery, 15, 'STAIRS', '#3ae88a', 0.5, 1.8);
-  // The flat off the attic: the fire lit, the stockings up, the backstage pass on a table, and the raver still awake.
+  // The flat off the attic: the records out, the backstage pass on a table, and the raver still awake.
   const lunch = branch(d, gallery, 9, 'front', 3);
   lunch.hall(3, { wall: 'plywood' });
   const cafe = lunch.room(7, 9, { floor: 'carpet', wall: 'posters' });
@@ -134,7 +134,7 @@ export function rooftop() {
   d.turn('+x', { wall: 'curtain' });
   d.hall(3, { wall: 'curtain', floor: 'planks' });
 
-  // The ballroom: the office party at the little tables, the crystals in the corner, the band's gear on stage.
+  // The ballroom: the party at the little tables, the crystals in the corner, the band's gear on stage.
   const cabaret = d.room(15, 13, { floor: 'planks', wall: 'curtain' });
   for (const b of [-4, 2]) g.block(...cabaret.rect(3, 4, b, 2), 0.7, { prop: 'cafe' });
   g.block(...cabaret.rect(9, 3, -4, 2), 1.0, { prop: 'piano' });

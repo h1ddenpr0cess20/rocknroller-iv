@@ -1,6 +1,6 @@
 # Other games
 
-Rock 'n' Roller V is one of a family of small browser games. Most of them take a
+Rock 'n' Roller IV is one of a family of small browser games. Most of them take a
 character asset from another repository, as it is, and build a game around it.
 These are the others.
 
@@ -29,7 +29,15 @@ after it are built on it.
   and the premiere.
 - **[Rock 'n' Roller III: World Tour](https://github.com/h1ddenpr0cess20/rocknroller-iii)**:
   the third. Rock goes abroad and rolls through ten cities, from London to New
-  York. This game, the fifth, is built on its stops.
+  York. Rock 'n' Roller V is built on its stops.
+- **Rock 'n' Roller IV: Krystal Kastles** (this game): the fourth. It is
+  2010, Rock is cut to a jewel, and he rolls through ten nights of the scene,
+  from a loft party to Krystal's own kastle, past crystal walls, finding her
+  crystal balls to cut himself new jewels.
+- **[Rock 'n' Roller V: Rock'n Around the Christmas Tree](https://github.com/h1ddenpr0cess20/rocknroller-v)**:
+  the fifth. Rock is home for the holidays and booked every night of the
+  twelve before Christmas, from the Christmas market to the lighting of the
+  big tree.
 - **[Catroller](https://github.com/h1ddenpr0cess20/catroller)**: a sneaky
   rolling game. You're a ball of red yarn loose in a house at night, trying to
   reach the cat flap past six cats. Mice, flies and beetles keep the cats busy,

@@ -74,7 +74,7 @@ export function kaves() {
   g.foe('emo', ...gully.tile(7, 1), { range: 3 }).foe('emo', ...gully.tile(13, -1), { range: 3 });
   g.pick(...gully.tile(2, 0), 5).pick(...gully.tile(7, -1), 5).pick(...gully.tile(14, 1), 10);
   sign(gully, 7, 'AVALANCHE', '#ff7a1a', 0.45);
-  // Off the gully, out along a cornice on a ladder bridge: a crystal ball in a climbers' bivouac.
+  // Off the gully, out along a ledge on a ladder bridge: a crystal ball in the cavers' camp.
   const corniceRoot = branch(d, gully, 7, 'front', 3);
   const cornice = corniceRoot.bridge(7, { floor: 'planks', color: 2 });
   g.foe('bat', ...cornice.tile(3, 0), { path: [cornice.tile(1, 0), cornice.tile(5, 0)] });
@@ -127,7 +127,7 @@ export function kaves() {
   d.hall(3, CAVE);
   d.turn('+x', CAVE);
 
-  // The glacier: the crevasses bridged with ladders, robots out looking for somebody, and a woodshed buried in the drift.
+  // The crystal shelf: the cracks bridged with ladders, robots out looking for somebody, and a kit store buried in the rockfall.
   const glacier = d.hall(4, { width: 7, ...CAVE });
   g.pick(...glacier.tile(1, 0), 10);
   const ladder = d.bridge(6, { width: 3, floor: 'planks', color: 2 });
@@ -137,7 +137,7 @@ export function kaves() {
   g.pick(...shelf.tile(2, -2), 10).pick(...shelf.tile(6, 0), 10);
   g.tape(...shelf.tile(7, -2));
   g.lighter(...shelf.tile(7, 2));
-  // Behind a drift at the side of the glacier: a woodshed, and the last crystal ball.
+  // Behind the rockfall at the side of the shelf: the kit store, and the last crystal ball.
   const buried = branch(d, shelf, 4, 'back', 4);
   const debris = buried.hall(6, { floor: 'scree', wall: 'crystal' });
   flat(g, debris, 1, { look: 'stone', breakAt: 6.5 });
@@ -149,7 +149,7 @@ export function kaves() {
   d.hall(3, CAVE);
   d.turn('+z', CAVE);
 
-  // The toboggan run: down a banked channel of crystal, fast, to the shore.
+  // The chute: down a banked channel of crystal, fast, to the shore.
   d.hall(2, { floor: 'scree', wall: 'crystal' });
   d.chute(14, 7, { width: 3, floor: 'scree' });
   d.hall(4, { floor: 'scree', wall: 'crystal' });

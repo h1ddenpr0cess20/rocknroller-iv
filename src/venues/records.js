@@ -52,7 +52,7 @@ export function records() {
   d.turn('+z', FLOOR);
   d.stairs(3, 1.5, { wall: 'posters' });
 
-  // The ground floor: new releases and box sets, a heap of display record crates, the fake glitter blowing, everybody buying.
+  // The ground floor: new releases and box sets, a heap of display record crates, the fog machine going, nobody buying.
   const ground = d.room(24, 11, FLOOR);
   for (const k of [3, 11, 23]) g.light('streetlamp', ...ground.tile(k, -ground.back * 4), { height: 2.6 });
   g.block(...ground.rect(18, 3, -ground.back * 4 - (ground.back > 0 ? 1 : 0), 2), 0.9, { prop: 'crates' });
@@ -72,7 +72,7 @@ export function records() {
   // A display's light sweeping the floor.
   g.light('spot', ...wallTile(ground, 17), { colors: [SLEEVES[3], SLEEVES[0]], radius: 3, aim: toBack(ground).map((v) => -5 * v), height: 1.3, angle: 0.24 });
 
-  // the glow room, up the stairs off the ground floor: a ride to sit in for the photo, the mirror ball, a hipster.
+  // the glow room, up the stairs off the ground floor: a rack of bikes for the photo, the mirror ball, a hipster.
   const up = branch(d, ground, 9, 'back', 6);
   up.hall(3, { floor: 'planks', wall: 'posters' });
   const wonder = up.room(9, 9, GROTTO);
@@ -83,7 +83,7 @@ export function records() {
   g.tape(...wonder.tile(7, -3));
   g.light('ball', ...wonder.tile(4, 0), { colors: SLEEVES, height: 2.4 });
   sign(wonder, 7.5, 'GLOW ROOM', SLEEVES[2], 0.4, 1.6);
-  // The changing room, behind its frosted glass: the first crystal ball.
+  // The changing room, behind its curtain: the first crystal ball.
   const inner = branch(up, wonder, 6, 'front', 5);
   const door = inner.hall(5, FLOOR);
   flat(g, door, 3, { look: 'glass', breakAt: 6 });
@@ -93,7 +93,7 @@ export function records() {
   d.hall(2, FLOOR);
   d.turn('+x', FLOOR);
 
-  // The toy aisle: the counters down one side, the display disco balls coming down off the ceiling, shop security at the end.
+  // The 7" aisle: the counters down one side, the display disco balls coming down off the ceiling, shop security at the end.
   const aisle = d.hall(16, { width: 5, floor: 'checker', wall: 'posters' });
   g.drop(...across(aisle, 5, { beats: 4 }));
   g.drop(...across(aisle, 11, { beats: 4, offset: 0.5 }));
@@ -106,7 +106,7 @@ export function records() {
   d.stairs(4, 2, { wall: 'posters' });
   d.hall(2, FLOOR);
 
-  // The tape room: the counter, the gift-wrap desk, tables, a tin robot demonstrating itself, the promoter on his break, a kid loose.
+  // The tape room: the counter, the listening desk, tables, a tin robot demonstrating itself, the promoter on his break, a kid loose.
   const food = d.room(17, 13, { floor: 'checker', wall: 'crystal' });
   g.block(...food.rect(3, 9, food.back * 6, 1), 0.9, { prop: 'bar' });
   g.block(...food.rect(13, 2, -food.back * 5, 1), 0.8, { prop: 'crates' });
@@ -115,7 +115,7 @@ export function records() {
   g.foe('emo', ...food.tile(2, 3), { range: 3 });
   g.pick(...food.tile(2, -2), 10).pick(...food.tile(10, 5), 10).pick(...food.tile(15, -3), 10);
   g.lighter(...food.tile(16, -5));
-  // The backstage pass, left on a table by somebody from the band who came down for a mince pie.
+  // The backstage pass, left on a table by somebody from the band who came down for a coffee.
   g.pass(...food.tile(11, -3));
   sign(food, 8, 'TAPES', SLEEVES[2], 0.6, 1.9);
   g.light('laser', ...wallTile(food, 4), { colors: [SLEEVES[1], SLEEVES[4]], height: 2.2 });

@@ -138,7 +138,7 @@ export function mass() {
   d.hall(2, { floor: 'asphalt', wall: 'fence' });
   d.turn('+x', { floor: 'cobble', wall: 'fence' });
 
-  // The town square: a drift of glitter in the middle, the zines men and shards to bounce off, the riders, the bandstand at the end.
+  // The town square: a bowl of grass in the middle, the cones to bounce off, the riders, the bandstand at the end.
   const town = d.room(17, 13, { floor: 'cobble', wall: 'fence' });
   g.bowl(...town.rect(3, 5, 1, 5), d.h, 0.5, { tex: 'grass' });
   for (const [a, b] of [[3, -4], [14, -4]]) g.bumper(...town.tile(a, b), { radius: 0.45, look: 'shard' });
@@ -148,7 +148,7 @@ export function mass() {
   g.vinyl(...town.tile(16, 5), 70);
   wash(g, town, [SPOKES[3], SPOKES[1]], { cans: 3, program: 'static' });
   sign(town, 4, 'BANDSTAND', SPOKES[0], 0.45, 1.7);
-  // Behind the grotto's painted backdrop at the back of the square: the last crystal ball.
+  // Behind the bandstand's painted backdrop at the back of the square: the last crystal ball.
   const grotto = branch(d, town, 9, 'back', 7);
   const backdrop = grotto.hall(5, { wall: 'flats' });
   flat(g, backdrop, 3, { look: 'backdrop' });
