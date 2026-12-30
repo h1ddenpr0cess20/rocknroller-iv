@@ -1,6 +1,6 @@
 import { createBall, createTable, FOOT, RADIUS } from 'madness-engine/heroes/krystal/model';
-import { gloss, glow, kit, metal, seeded, std } from 'madness-engine/scenery/gear/dressing';
-import { hangers, mat, row, shadow } from 'madness-engine/scenery/gear/common';
+import { gloss, glow, kit, metal, seeded, std } from 'madness-classics/scenery/gear/dressing';
+import { hangers, mat, row, shadow } from 'madness-classics/scenery/gear/common';
 
 /**
  * Krystal Kastles' set dressing. Krystal herself, the crystal ball on her

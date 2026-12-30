@@ -1,6 +1,6 @@
-import { digger } from 'madness-engine/venue/dig';
+import { digger } from 'madness-classics/venue/dig';
 import { Venue } from '../venue.js';
-import { across, barred, branch, flat, frontHeading, wallTile, wash } from 'madness-engine/venue/helpers';
+import { across, barred, branch, flat, frontHeading, wallTile, wash } from 'madness-classics/venue/helpers';
 
 /**
  * Night 8: Critical Mass. The last Friday of the month, and every bike in
