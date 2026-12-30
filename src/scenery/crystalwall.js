@@ -1,4 +1,4 @@
-import { WALLS } from 'madness-engine/textures/venue';
+import { WALLS } from 'madness-classics/textures/venue';
 import { DETAIL, pair, pixels, random } from 'madness-engine/textures/painters';
 import { CRYSTAL } from './kastle.js';
 

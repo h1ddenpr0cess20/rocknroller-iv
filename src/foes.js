@@ -1,6 +1,6 @@
 import { CAST } from './models/cast/index.js';
 import { isBaked, ready } from './models/library.js';
-import { createFoeMeshes } from 'madness-engine/venue/foemesh';
+import { createFoeMeshes } from 'madness-classics/venue/foemesh';
 
 /**
  * Who is in the way: the scene, in 2010 — the hipsters, the scene kids, the
@@ -71,7 +71,7 @@ export const FOES = Object.freeze({
   dragon: { name: 'The Red Dragon', blurb: 'Asleep under the castle since before there was a castle. The bass woke it. It lunges.', move: 'walk', toughness: 10, power: 12, hype: 1500, radius: 1.05, speed: 1.8, boss: true, hp: 70, tactic: 'lunge' },
 });
 
-export { BOARD_DETAIL, FLIGHT, KNOCKED_OUT, STRIKE } from 'madness-engine/venue/foemesh';
+export { BOARD_DETAIL, FLIGHT, KNOCKED_OUT, STRIKE } from 'madness-classics/venue/foemesh';
 
 /** A foe to look at: the engine's mesh, with this tour's roster and cast. */
 export const { createFoeMesh } = createFoeMeshes({ foes: FOES, cast: CAST, isBaked, ready });

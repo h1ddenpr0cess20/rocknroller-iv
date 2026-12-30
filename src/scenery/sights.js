@@ -1,5 +1,5 @@
-import { FACING, PROPS } from 'madness-engine/scenery/gear/decor';
-import { BUMPERS, DROPS } from 'madness-engine/scenery/gear/travel';
+import { FACING, PROPS } from 'madness-classics/scenery/gear/decor';
+import { BUMPERS, DROPS } from 'madness-classics/scenery/gear/travel';
 import './crystalwall.js';
 import { iceblocks } from './iceblocks.js';
 import * as KASTLE from './kastle.js';

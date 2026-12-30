@@ -1,6 +1,6 @@
-import { digger } from 'madness-engine/venue/dig';
+import { digger } from 'madness-classics/venue/dig';
 import { Venue } from '../venue.js';
-import { barred, branch, facingRot, flat, toBack, wallTile, wash } from 'madness-engine/venue/helpers';
+import { barred, branch, facingRot, flat, toBack, wallTile, wash } from 'madness-classics/venue/helpers';
 
 /**
  * Night 10: The Krystal Kastle. The last show of the tour, in Krystal's own

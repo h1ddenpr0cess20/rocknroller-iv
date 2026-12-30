@@ -1,6 +1,6 @@
-import { digger } from 'madness-engine/venue/dig';
+import { digger } from 'madness-classics/venue/dig';
 import { Venue } from '../venue.js';
-import { across, backTile, barred, branch, center, flat, loop, toBack, wallTile, wash } from 'madness-engine/venue/helpers';
+import { across, backTile, barred, branch, center, flat, loop, toBack, wallTile, wash } from 'madness-classics/venue/helpers';
 
 /**
  * Night 4: The Synth Factory. An old mill where they build synthesizers by
